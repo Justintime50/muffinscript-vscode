@@ -1,6 +1,6 @@
 # MuffinScript VS Code Extension
 
-The [MuffinScript VS Code Extension](https://marketplace.visualstudio.com/items?itemName=JustinHammond.muffinscript) adds syntax highlighting support to VS Code for the MuffinScript programming language.
+The [MuffinScript VS Code Extension](https://marketplace.visualstudio.com/items?itemName=JustinHammond.muffinscript) adds syntax highlighting support to VS Code for the [MuffinScript programming language](https://github.com/justintime50/muffinscript).
 
 MuffinScript files may look something like this:
 
