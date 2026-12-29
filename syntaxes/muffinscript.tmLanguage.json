@@ -84,7 +84,7 @@
       "patterns": [
         {
           "name": "support.function.muffinscript",
-          "match": "\\b(p|type|cat|sleep)\\b(?=\\()"
+          "match": "\\b(p|type|cat|sleep|str|int|float)\\b(?=\\()"
         }
       ]
     },

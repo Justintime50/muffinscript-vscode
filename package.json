@@ -3,7 +3,7 @@
   "displayName": "MuffinScript",
   "description": "Syntax highlighting for the MuffinScript programming language.",
   "publisher": "JustinHammond",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "engines": {
     "vscode": "^1.92.0"
   },
